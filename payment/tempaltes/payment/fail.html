@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Payment Failed</title>
+</head>
+<body>
+    <h1>❌ Payment Failed</h1>
+    <p>Unfortunately, your payment could not be processed.</p>
+    <p>Error: {{ request.POST.error }}</p>
+    <a href="/">Return to Home</a>
+</body>
+</html>
